@@ -72,7 +72,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
         title: const Text('Simple Calculator'),
         backgroundColor: Colors.deepPurple,
       ),
-      backgroundColor: Colors.black,
+      backgroundColor: Colors.white,
       body: Column(
         children: [
           Expanded(
@@ -86,13 +86,16 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                   children: [
                     Text(
                       _expression,
-                      style: const TextStyle(color: Colors.white70, fontSize: 32),
+                      style: const TextStyle(
+                        color: Colors.black54, // Changed to dark color for visibility
+                        fontSize: 32,
+                      ),
                     ),
                     const SizedBox(height: 10),
                     Text(
                       _result,
                       style: const TextStyle(
-                        color: Colors.white,
+                        color: Colors.black, // Changed to dark color for visibility
                         fontSize: 48,
                         fontWeight: FontWeight.bold,
                       ),
@@ -102,7 +105,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
               ),
             ),
           ),
-          Divider(color: Colors.white24),
+          Divider(color: Colors.black26),
           SizedBox(
             height: 400,
             child: GridView.builder(
@@ -118,7 +121,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                 bool isOperator = ['/', '*', '-', '+', '='].contains(button);
                 return ElevatedButton(
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: isOperator ? Colors.deepPurple : Colors.grey[850],
+                    backgroundColor: isOperator ? Colors.deepPurple : Colors.grey[300],
                     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                     elevation: 5,
                   ),
@@ -127,7 +130,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
                     button,
                     style: TextStyle(
                       fontSize: 28,
-                      color: isOperator ? Colors.white : Colors.white70,
+                      color: isOperator ? Colors.white : Colors.black87,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
@@ -140,3 +143,4 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
     );
   }
 }
+
